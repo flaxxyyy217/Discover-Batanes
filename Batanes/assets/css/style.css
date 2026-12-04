@@ -245,25 +245,17 @@ main .content:last-of-type {
 .attr-card {
     background: var(--surface);
     border: 1px solid var(--line);
-    border-radius: 20px;
+    border-radius: 12px;
     overflow: hidden;
+    box-shadow: 0 4px 12px rgba(11, 47, 63, 0.12);
 }
 
-
-/* Food Gallery Images */
+/* Card images */
 .attr-photo {
     width: 100%;
     height: 210px;
     object-fit: cover;
     display: block;
-}
-
-/* Food Cards */
-.attr-card {
-    background: var(--surface);
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(11, 47, 63, 0.12);
 }
 
 .attr-body {
@@ -441,13 +433,6 @@ main .content:last-of-type {
     }
 }
 
-.food-link {
-    text-align: left;
-    margin-top: 25px;
-}
-
-
-
 /* ---------- Food: restaurant list ---------- */
 
 .list {
@@ -548,53 +533,4 @@ tr:last-child td {
     font-size: 15px;
     line-height: 1.6;
     margin: 0;
-}
-
-
-/* ---------- Contact ---------- */
-
-
-.group-footer {
-    background: var(--brand-deep);
-    color: #fff;
-    text-align: center;
-    padding: 35px 20px;
-    margin-top: 50px;
-}
-
-.group-footer h3 {
-    font-family: 'Bricolage Grotesque', sans-serif;
-    margin-bottom: 8px;
-}
-
-.footer-subtitle {
-    margin-bottom: 18px;
-}
-
-.members {
-    line-height: 1.8;
-    margin-bottom: 25px;
-}
-
-.contributions {
-    max-width: 600px;
-    margin: 0 auto 25px;
-}
-
-.contributions h4 {
-    font-family: 'Bricolage Grotesque', sans-serif;
-    margin-bottom: 12px;
-}
-
-.contributions ul {
-    display: inline-block;
-    text-align: left;
-    line-height: 1.8;
-    padding-left: 20px;
-}
-
-.copyright {
-    font-size: 12px;
-    margin-top: 20px;
-    color: #DCE8DA;
 }

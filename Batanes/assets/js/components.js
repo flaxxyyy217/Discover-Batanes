@@ -18,7 +18,7 @@
     if (n.href) return '<li>' + link(n.label, n.href) + '</li>';
     var active = n.items.some(function (i) { return i[1] === page; });
     return '<li class="has-menu' + (active ? ' is-active' : '') + '">' +
-      '<button type="button" aria-expanded="false">' + n.label + '</button>' +
+      '<button type="button" aria-haspopup="true" aria-expanded="false">' + n.label + '</button>' +
       '<ul class="menu">' + n.items.map(function (i) { return '<li>' + link(i[0], i[1]) + '</li>'; }).join('') + '</ul></li>';
   }).join('');
 
@@ -80,13 +80,27 @@
         setOpen(g, !g.classList.contains('open'));
         closeGroups(g);
       });
+      b.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          closeGroups(g);
+          setOpen(g, true);
+          var links = g.querySelectorAll('.menu a');
+          if (links.length) {
+            (e.key === 'ArrowDown' ? links[0] : links[links.length - 1]).focus();
+          }
+        }
+      });
     });
     document.addEventListener('click', function () { closeGroups(); });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') {
+        var active = document.activeElement;
+        var group = active && active.closest ? active.closest('.has-menu') : null;
         closeGroups();
         header.classList.remove('nav-open');
         navBtn.setAttribute('aria-expanded', 'false');
+        if (group) group.querySelector('button').focus();
       }
     });
 

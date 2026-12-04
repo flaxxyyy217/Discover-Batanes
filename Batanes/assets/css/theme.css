@@ -36,6 +36,14 @@ html[data-theme="dark"] {
 html { scroll-padding-top: 96px; }
 .page-banner, .banner { padding-top: 140px; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.skip-link {
+  position: fixed; left: 14px; top: 0; z-index: 100;
+  transform: translateY(-120%);
+  background: var(--brand); color: #fff;
+  padding: 10px 16px; border-radius: 0 0 12px 12px;
+  font-weight: 600;
+}
+.skip-link:focus { transform: translateY(0); }
 
 /* ---------- Glass header ---------- */
 .site-header { position: fixed; top: 14px; left: 14px; right: 14px; z-index: 50; }
