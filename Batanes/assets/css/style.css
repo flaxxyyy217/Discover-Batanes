@@ -1,4 +1,3 @@
-
 /* ---------- Base ---------- */
 
 * {
@@ -7,13 +6,13 @@
 }
 
 body {
-    font-family: 'Open Sans', sans-serif;
-    color: #0B2F3F;
-    background: #F7F4EC;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--ink);
+    background: var(--bg);
 }
 
 h1, h2, h3, .logo {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Bricolage Grotesque', sans-serif;
 }
 
 a {
@@ -22,77 +21,29 @@ a {
 }
 
 
-/* ---------- Header and menu ---------- */
-
-header {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 5;
-
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-
-    gap: 12px 24px;
-    padding: 20px 32px;
-    color: #fff;
-}
-
-header.solid {
-    position: static;
-    background: #0B4F6C;
-}
-
-.logo {
-    font-weight: 700;
-    font-size: 22px;
-    white-space: nowrap;
-}
-
-nav {
-    display: flex;
-    justify-content: flex-end;
-    flex-wrap: wrap;
-    gap: 8px 18px;
-    font-size: 14px;
-    font-weight: 600;
-}
-
-nav a {
-    white-space: nowrap;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-
 /* ---------- Buttons ---------- */
 
 .btn {
     display: inline-block;
-    background: #fff;
-    color: #0B4F6C;
+    background: var(--surface);
+    color: var(--primary-text);
     border-radius: 999px;
     padding: 15px 32px;
     font-weight: 600;
 }
 
 .btn:hover {
-    background: #E9E4D6;
+    background: var(--line);
 }
 
 .dark-btn {
-    background: #0B4F6C;
+    background: var(--brand);
     color: #fff;
     margin-top: 8px;
 }
 
 .dark-btn:hover {
-    background: #0B2F3F;
+    background: var(--brand-deep);
 }
 
 
@@ -116,8 +67,8 @@ nav a:hover {
         ),
         linear-gradient(
             180deg,
-            #0B4F6C 0%,
-            #3F8FA8 80%
+            var(--brand) 0%,
+            var(--brand-2) 80%
         );
 }
 
@@ -170,20 +121,20 @@ nav a:hover {
 }
 
 .links a {
-    background: #fff;
-    border: 1px solid #DDD6C4;
+    background: var(--surface);
+    border: 1px solid var(--line);
     border-radius: 20px;
     padding: 24px;
 }
 
 .links a:hover {
-    border-color: #0B4F6C;
+    border-color: var(--primary-text);
 }
 
 .links h3 {
     font-size: 18px;
     margin-bottom: 6px;
-    color: #0B4F6C;
+    color: var(--primary-text);
 }
 
 .links p {
@@ -195,7 +146,7 @@ nav a:hover {
 /* ---------- Inner pages: banner and content ---------- */
 
 .page-banner {
-    background: linear-gradient(180deg, #0B4F6C, #3F8FA8);
+    background: linear-gradient(180deg, var(--brand), var(--brand-2));
     color: #fff;
     text-align: center;
     padding: 70px 24px;
@@ -263,15 +214,15 @@ main .content:last-of-type {
 }
 
 .facts div {
-    background: #fff;
-    border: 1px solid #DDD6C4;
+    background: var(--surface);
+    border: 1px solid var(--line);
     border-radius: 20px;
     padding: 20px;
 }
 
 .facts h3 {
     font-size: 15px;
-    color: #2E6B38;
+    color: var(--green-ink);
     margin-bottom: 6px;
 }
 
@@ -292,8 +243,8 @@ main .content:last-of-type {
 }
 
 .attr-card {
-    background: #fff;
-    border: 1px solid #DDD6C4;
+    background: var(--surface);
+    border: 1px solid var(--line);
     border-radius: 20px;
     overflow: hidden;
 }
@@ -309,7 +260,7 @@ main .content:last-of-type {
 
 /* Food Cards */
 .attr-card {
-    background: #fff;
+    background: var(--surface);
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(11, 47, 63, 0.12);
@@ -320,14 +271,14 @@ main .content:last-of-type {
 }
 
 .attr-body h3 {
-    font-family: 'Poppins', sans-serif;
-    color: #0B4F6C;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    color: var(--primary-text);
     margin-bottom: 10px;
 }
 
 .attr-body p {
-    font-family: 'Open Sans', sans-serif;
-    color: #0B2F3F;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--ink);
     font-size: 14px;
     line-height: 1.7;
 }
@@ -335,7 +286,7 @@ main .content:last-of-type {
 /* Experiences Button */
 .experience-btn {
     display: inline-block;
-    background: #0B4F6C;
+    background: var(--brand);
     color: #fff;
     padding: 14px 30px;
     border-radius: 30px;
@@ -346,14 +297,14 @@ main .content:last-of-type {
 }
 
 .experience-btn:hover {
-    background: #0B2F3F;
+    background: var(--brand-deep);
     transform: translateY(-3px);
 }
 
 /* ---------- Experiences and Guide: timeline ---------- */
 
 .timeline {
-    border-left: 3px solid #3F8FA8;
+    border-left: 3px solid var(--brand-2);
     padding-left: 24px;
     display: grid;
     gap: 28px;
@@ -371,8 +322,8 @@ main .content:last-of-type {
     width: 15px;
     height: 15px;
     border-radius: 50%;
-    background: #0B4F6C;
-    border: 3px solid #F7F4EC;
+    background: var(--brand);
+    border: 3px solid var(--bg);
 }
 
 .t-day {
@@ -381,7 +332,7 @@ main .content:last-of-type {
     font-weight: 600;
     letter-spacing: .08em;
     text-transform: uppercase;
-    color: #2E6B38;
+    color: var(--green-ink);
     margin-bottom: 4px;
 }
 
@@ -404,8 +355,8 @@ main .content:last-of-type {
 }
 
 .story {
-    background: #fff;
-    border: 1px solid #DDD6C4;
+    background: var(--surface);
+    border: 1px solid var(--line);
     border-radius: 20px;
     padding: 22px;
 }
@@ -418,7 +369,7 @@ main .content:last-of-type {
 
 .story figcaption {
     font-weight: 600;
-    color: #0B4F6C;
+    color: var(--primary-text);
 }
 
 
@@ -434,7 +385,7 @@ main .content:last-of-type {
 
 /* Gallery Card */
 .shot {
-    background: #fff;
+    background: var(--surface);
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(11, 47, 63, 0.12);
@@ -464,15 +415,15 @@ main .content:last-of-type {
 }
 
 .shot-info h3 {
-    font-family: 'Poppins', sans-serif;
-    color: #0B4F6C;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    color: var(--primary-text);
     font-size: 16px;
     margin-bottom: 8px;
 }
 
 .shot-info p {
-    font-family: 'Open Sans', sans-serif;
-    color: #0B2F3F;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--ink);
     font-size: 13px;
     line-height: 1.6;
 }
@@ -505,8 +456,8 @@ main .content:last-of-type {
 }
 
 .list-item {
-    background: #fff;
-    border: 1px solid #DDD6C4;
+    background: var(--surface);
+    border: 1px solid var(--line);
     border-radius: 20px;
     padding: 20px;
 }
@@ -531,7 +482,7 @@ main .content:last-of-type {
 table {
     width: 100%;
     border-collapse: collapse;
-    background: #fff;
+    background: var(--surface);
     border-radius: 16px;
     overflow: hidden;
 }
@@ -539,14 +490,14 @@ table {
 th, td {
     text-align: left;
     padding: 14px 18px;
-    border-bottom: 1px solid #DDD6C4;
+    border-bottom: 1px solid var(--line);
     font-size: 16px;
 }
 
 th {
-    background: #0B4F6C;
+    background: var(--brand);
     color: #fff;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Bricolage Grotesque', sans-serif;
     font-weight: 600;
     font-size: 15px;
 }
@@ -573,8 +524,8 @@ tr:last-child td {
 }
 
 .act-card {
-    background: #fff;
-    border: 1px solid #DDD6C4;
+    background: var(--surface);
+    border: 1px solid var(--line);
     border-radius: 20px;
     padding: 24px;
     text-align: center;
@@ -583,7 +534,7 @@ tr:last-child td {
 .act-card svg {
     width: 44px;
     height: 44px;
-    stroke: #0B4F6C;
+    stroke: var(--brand);
     fill: none;
     stroke-width: 1.8;
 }
@@ -604,7 +555,7 @@ tr:last-child td {
 
 
 .group-footer {
-    background: #0B2F3F;
+    background: var(--brand-deep);
     color: #fff;
     text-align: center;
     padding: 35px 20px;
@@ -612,7 +563,7 @@ tr:last-child td {
 }
 
 .group-footer h3 {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Bricolage Grotesque', sans-serif;
     margin-bottom: 8px;
 }
 
@@ -631,7 +582,7 @@ tr:last-child td {
 }
 
 .contributions h4 {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Bricolage Grotesque', sans-serif;
     margin-bottom: 12px;
 }
 
@@ -646,43 +597,4 @@ tr:last-child td {
     font-size: 12px;
     margin-top: 20px;
     color: #DCE8DA;
-}
-
-
-
-/* ---------- Footer ---------- */
-
-footer {
-  background: #0B2F3F;
-  color: #fff;
-  text-align: center;
-  padding: 28px 24px;
-  font-size: 18px;
-}
-
-.names{
-  text-align: center;
-  padding: 28px 24px;
-  font-size: 18px
-}
-
-
-/* ---------- Small screens ---------- */
-
-@media (max-width: 1150px) {
-    header {
-        flex-direction: column;
-        text-align: center;
-        padding: 16px;
-    }
-
-    nav {
-        justify-content: center;
-        font-size: 13px;
-        gap: 6px 14px;
-    }
-
-    .banner {
-        padding-top: 190px;
-    }
 }
